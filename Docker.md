@@ -1,0 +1,1 @@
+We dockerized this repository. Meaning that we created a Dockerfile which enables us to create and publish a Docker image. This in turn lets our users create their own container from our image and use the automator from within the container without having to deal with installing software to get the automator to run locally.
