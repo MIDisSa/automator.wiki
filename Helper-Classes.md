@@ -13,7 +13,8 @@ The ABMRunner starts up our Agent-based Model and interacts with it using NetLog
 The CLIRunner contains and runs the CLI-commands to run the selected optimization in the background using BehaviorSearch (Optimization tool which comes with NetLogo). There is no direct output, the optimizer instead creates CSV-files with the results and stores them in a separate folder in the repository.
 
 ## ModelInput
-This class models the input needed for the NetLogo model. It has three class parameters ```numberOfTicks```, ```frequencyDirectAd```, and ```kindOfIntervention``` and the only methods it contains are the getter methods for these parameters. The ```modelResults``` endpoint receives the three parameters as input in JSON form and maps it directly into the class.
+This class models the input needed for the NetLogo model. The only methods it contains are the getter methods for these parameters. The ```modelResults``` endpoint receives these parameters as input in JSON form and maps it directly into the class.
+![grafik](https://github.com/ABM-Tanzania/automator/assets/34133192/23879337-39fc-43c0-8017-aae0c4ea1786)
 
 ## ModelResults
 The ModelResults class has a similar function to the ModelInput class. It contains as class parameters all the parameters that the model returns (```awareFarmers```, ```adopters```, ```awareFarmersPerTick```, ```adoptersPerTick```) and provides getter and setter methods for those parameters.
