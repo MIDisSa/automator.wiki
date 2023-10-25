@@ -1,9 +1,17 @@
-| Rest Mapping | Endpoint | RequestBody | Return | Implemented |
+| Rest Mapping | Endpoint | RequestBody | Return | Implemented | Status |
 |--------------|----------|-------------|--------|-------------|
-| GET | / | | "Greetings from Spring Boot!" |x
-| POST | /results | ModelInput | ModelResults |x
-| GET | /maxAdopters | | CSV with values to maximize Adopters |x
-| GET | /maxKnowledge | | CSV with values to maximize Adopters + Considerers |x
-| GET | /minCost | | CSV with values to minimize intervention cost per Adopter |x
+| GET | / | | "Greetings from Spring Boot!" | x
 | GET | /testOptimizer | | optimizer result of test model | x
-| POST | /uploadCSV | CSV File | | x
+| POST | /results | ModelInput | ModelResults | | Not Acceptable - 406
+| POST | /results | ModelInput | ModelResults | | OK - 200
+| POST | /resultsGUI | ModelInput | | | Not Acceptable - 406
+| POST | /resultsGUI | ModelInput | | | OK - 200
+| POST | /optimization | parameters as json (budget und type optimiz) | json with optimal values | | Ok - 200
+| POST | /optimization | parameters as json (budget und type optimiz) | json with optimal values | | Bad Request - 400
+| POST | /uploadRawCSV | CSV File | |  | Ok - 200
+| POST | /uploadRawCSV | CSV File | |  | Bad Request - 400
+| POST | /uploadRawCSV | CSV File | |  | Unsupported Media Type - 415
+| POST | /updateInput | parameters as json | void | | OK - 200
+| POST | /updateInput | parameters as json | void | | Bad Request - 400
+| PUT | /reset |  | void | | OK - 200
+| PUT | /reset |  | void | | Bad Request - 400
