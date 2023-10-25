@@ -1,7 +1,7 @@
 | Rest Mapping | Endpoint | RequestBody | Return | Implemented | Status |
-|--------------|----------|-------------|--------|-------------|
-| GET | / | | "Greetings from Spring Boot!" | x
-| GET | /testOptimizer | | optimizer result of test model | x
+|--------------|----------|-------------|--------|-------------|--------|
+| GET | / | | "Greetings from Spring Boot!" | x |
+| GET | /testOptimizer | | optimizer result of test model | x |
 | POST | /results | ModelInput | ModelResults | | Not Acceptable - 406
 | POST | /results | ModelInput | ModelResults | | OK - 200
 | POST | /resultsGUI | ModelInput | | | Not Acceptable - 406
