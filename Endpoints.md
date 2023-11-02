@@ -13,5 +13,5 @@
 | POST | /uploadRawCSV | CSV File | |  | Unsupported Media Type - 415 |
 | POST | /updateInput | parameters as json | void | | OK - 200 |
 | POST | /updateInput | parameters as json | void | | Bad Request - 400 |
-| PUT | /reset |  | void | | OK - 200 |
-| PUT | /reset |  | void | | Bad Request - 400 |
+| PUT | /resetInput |  | void | x| OK - 200 |
+| PUT | /resetInput |  | void | | Bad Request - 400 |
