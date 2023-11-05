@@ -2,8 +2,8 @@
 |--------------|----------|-------------|--------|-------------|--------|
 | GET | / | | "Greetings from Spring Boot!" | x |
 | GET | /testOptimizer | | optimizer result of test model | x |
-| POST | /results | ModelInput | ModelResults | | Not Acceptable - 406 |
-| POST | /results | ModelInput | ModelResults | | OK - 200 |
+| POST | /results | ModelInput | ModelResults | X | Not Acceptable - 406 |
+| POST | /results | ModelInput | ModelResults | X | OK - 200 |
 | POST | /resultsGUI | ModelInput | | | Not Acceptable - 406 |
 | POST | /resultsGUI | ModelInput | | | OK - 200 |
 | POST | /optimization | parameters as json (budget und type optimiz) | json with optimal values | | Ok - 200 |
