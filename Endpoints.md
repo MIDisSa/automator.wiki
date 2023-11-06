@@ -9,7 +9,7 @@
 | POST | /resultsGUI | ModelInput | | | OK - 200 |
 | POST | /optimization | parameters as json (budget und type optimiz) | json with optimal values | X | Ok - 200 |
 | POST | /optimization | parameters as json (budget und type optimiz) (faulty) | json with optimal values | X | Not Acceptable - 406 |
-| POST | /optimization | parameters as json (budget und type optimiz) | json with optimal values (faulty) | | Conflict - 409 |
+| POST | /optimization | parameters as json (budget und type optimiz) | json with optimal values (faulty) | X | Conflict - 409 |
 | POST | /uploadRawCSV | CSV File | |  | Ok - 200 |
 | POST | /uploadRawCSV | CSV File | |  | Bad Request - 400 |
 | POST | /uploadRawCSV | CSV File | |  | Unsupported Media Type - 415 |
