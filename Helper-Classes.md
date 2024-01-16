@@ -40,4 +40,4 @@ The UserInput class is the seconds input class that stores all the model paramet
 
 
 ## XMLUpdater
-The optimizer reads its settings from a specifically structured XML-file. These settings have to be accessed and updated every time the user starts an optimization process. That's what the XMLUpdater class is responsible for.
+The optimizer reads its settings from a specifically structured XML-file. These settings have to be accessed and updated every time the user starts an optimization process. This process is the XMLUpdater class' responsibility.
