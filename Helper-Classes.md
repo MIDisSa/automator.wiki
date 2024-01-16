@@ -33,7 +33,8 @@ The Converter class converts the optimizer's results which are stored in Optimiz
 The Parameters class' purpose is to store the values it is handed by the CSVReader and provide them when needed via getters.
 
 ## UserInput
-The UserInput class is the seconds input class that stores all the model parameters that depend on the user's preferences like number of days the model should run, intervention costs, intervention type etc.
+The UserInput class is the seconds input class that stores all the model parameters that depend on the user's preferences like number of days the model should run, intervention costs, intervention type etc.  
+![image](https://github.com/ABM-Tanzania/automator/assets/91471725/ae76dbd2-8a49-4721-87aa-272bd98358ac)
 
 
 ## XMLUpdater
