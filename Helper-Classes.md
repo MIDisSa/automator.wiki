@@ -14,7 +14,6 @@ The CSVReader class deals with a clean and processed csv file and stores the rel
 
 ## DataInput
 The input that the application gets from the frontend is stored in two different input classes. DataInput is one of them. The DataInput class stores all the model parameters which either can be derived from survey data or entered manually by the user.
-<img width="365" alt="dataInput" src="https://github.com/ABM-Tanzania/automator/assets/91471725/792b58d9-064d-4982-afa5-2de34eb10db6">
 
 
 ## ModelResults
@@ -34,7 +33,6 @@ The Parameters class' purpose is to store the values it is handed by the CSVRead
 
 ## UserInput
 The UserInput class is the seconds input class that stores all the model parameters that depend on the user's preferences like number of days the model should run, intervention costs, intervention type etc.
-<img width="323" alt="userInput" src="https://github.com/ABM-Tanzania/automator/assets/91471725/6f310b01-a681-4145-9222-33c3cbbad7a7">
 
 
 ## XMLUpdater
