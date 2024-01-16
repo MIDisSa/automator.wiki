@@ -14,6 +14,8 @@ The CSVReader class deals with a clean and processed csv file and stores the rel
 
 ## DataInput
 The input that the application gets from the frontend is stored in two different input classes. DataInput is one of them. The DataInput class stores all the model parameters which either can be derived from survey data or entered manually by the user.
+<img width="365" alt="dataInput" src="https://github.com/ABM-Tanzania/automator/assets/91471725/792b58d9-064d-4982-afa5-2de34eb10db6">
+
 
 ## ModelResults
 The ModelResults class has a similar function to the Input classes. It contains as class parameters all the parameters that the model returns (```awareFarmers```, ```adopters```, ```awareFarmersPerTick```, ```adoptersPerTick```, ```nrOfDirectAds```, ```nrOfChiefTrainings```, ```totalCost```) and provides getter and setter methods for those parameters.
@@ -32,12 +34,8 @@ The Parameters class' purpose is to store the values it is handed by the CSVRead
 
 ## UserInput
 The UserInput class is the seconds input class that stores all the model parameters that depend on the user's preferences like number of days the model should run, intervention costs, intervention type etc.
+<img width="323" alt="userInput" src="https://github.com/ABM-Tanzania/automator/assets/91471725/6f310b01-a681-4145-9222-33c3cbbad7a7">
+
 
 ## XMLUpdater
 The optimizer reads its settings from a specifically structured XML-file. These settings have to be accessed and updated every time the user starts an optimization process. That's what the XMLUpdater class is responsible for.
-
-
-## ModelInput
-This class models the input needed for the NetLogo model. The only methods it contains are the getter methods for these parameters. The ```modelResults``` endpoint receives these parameters as input in JSON form and maps it directly into the class.
-![grafik](https://github.com/ABM-Tanzania/automator/assets/34133192/23879337-39fc-43c0-8017-aae0c4ea1786)
-
