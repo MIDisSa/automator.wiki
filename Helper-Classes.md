@@ -18,11 +18,23 @@ The input that the application gets from the frontend is stored in two different
 ## ModelResults
 The ModelResults class has a similar function to the Input classes. It contains as class parameters all the parameters that the model returns (```awareFarmers```, ```adopters```, ```awareFarmersPerTick```, ```adoptersPerTick```, ```nrOfDirectAds```, ```nrOfChiefTrainings```, ```totalCost```) and provides getter and setter methods for those parameters.
 
+## OptimizationOutput
+
+
+## OptimizationResults
+The optimizer returns a specific set of output parameters in a specific form. The OptimizationOutput class' purpose is to store that kind of output and pass it on to the OptimizationResultsConverter class.
+
+## OptimizationResultsConverter
+The Converter class converts the optimizer's results which are stored in OptimizationResult into the applications actual output form which is stored in the OptimizationOuput class and can be accessed by the user.
+
 ## Parameters
 The Parameters class' purpose is to store the values it is handed by the CSVReader and provide them when needed via getters.
 
+## UserInput
+The UserInput class is the seconds input class that stores all the model parameters that depend on the user's preferences like number of days the model should run, intervention costs, intervention type etc.
 
-
+## XMLUpdater
+The optimizer reads its settings from a specifically structured XML-file. These settings have to be accessed and updated every time the user starts an optimization process. That's what the XMLUpdater class is responsible for.
 
 
 ## ModelInput
