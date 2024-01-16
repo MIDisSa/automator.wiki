@@ -18,7 +18,9 @@ The input that the application gets from the frontend is stored in two different
 
 
 ## ModelResults
-The ModelResults class has a similar function to the Input classes. It contains as class parameters all the parameters that the model returns (```awareFarmers```, ```adopters```, ```awareFarmersPerTick```, ```adoptersPerTick```, ```nrOfDirectAds```, ```nrOfChiefTrainings```, ```totalCost```) and provides getter and setter methods for those parameters.
+The ModelResults class has a similar function to the Input classes. It contains as class parameters all the parameters that the model returns and provides getter and setter methods for those parameters.  
+![image](https://github.com/ABM-Tanzania/automator/assets/91471725/ad9db7ef-8b67-4912-994a-ab7e19de5c00)
+
 
 ## OptimizationOutput
 
