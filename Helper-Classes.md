@@ -13,7 +13,8 @@ The CSVBuilder class helps with building the CSV-file which serves as storage fo
 The CSVReader class deals with a clean and processed csv file and stores the relevant values in the correct places in another helper class called 'Parameters'
 
 ## DataInput
-The input that the application gets from the frontend is stored in two different input classes. DataInput is one of them. The DataInput class stores all the model parameters which either can be derived from survey data or entered manually by the user.
+The input that the application gets from the frontend is stored in two different input classes. DataInput is one of them. The DataInput class stores all the model parameters which either can be derived from survey data or entered manually by the user.  
+![image](https://github.com/ABM-Tanzania/automator/assets/91471725/9ada24d9-212a-47d2-a279-c5ea9482447f)
 
 
 ## ModelResults
