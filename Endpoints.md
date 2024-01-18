@@ -7,11 +7,11 @@
 | GET | /downloadModelResultsCSV |  | CSV |  | Bad - 400 |
 | POST | /clearResultCSVs |  |  | X | OK - 200 |
 | POST | /clearResultCSVs |  |  | X | Bad - 400 |
-| POST | /updateInput | DataInput (json) | void | X | OK - 200 |
-| POST | /updateInput | DataInput (json) | void | X | Bad Request - 400 |
+| POST | /updateInput | DataInput (json) |  | X | OK - 200 |
+| POST | /updateInput | DataInput (json) |  | X | Bad Request - 400 |
 | PUT | /resetInput |  | workingDataInput (json) | X | OK - 200 |
-| POST | /updateGlobalInput | UserInput (json) | void | X | OK - 200 |
-| POST | /updateGlobalInput | UserInput (json) | void | X | Not Acceptable - 406 |
+| POST | /updateGlobalInput | UserInput (json) |  | X | OK - 200 |
+| POST | /updateGlobalInput | UserInput (json) |  | X | Not Acceptable - 406 |
 | POST | /resetGlobalInput |  | workingGlobalInput (json) | X | OK - 200 |
 | POST | /results | UserInput (json) | ModelResults (json) | X | OK - 200 |
 | POST | /results | UserInput (json) (faulty) | ModelResults (json) | X | Not Acceptable - 406 |
